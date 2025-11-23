@@ -1,0 +1,15 @@
+TOPMODEL FORTRAN files
+**************************
+
+TMOD9502.FOR	which contains the Fortran Code for a multiple subcatchment 
+		TOPMODEL application
+
+TOPT9502.FOR	which contains the Fortran code for interactive parameter 
+		optimisation and sensitivity analysis, for a single 
+		subcatchment version of TOPMODEL
+
+
+TCOMMON.FOR    	contains the Fortran Common Blocks for TMOD9502 and TOPT9502
+
+EVAP.FOR	contains a simple program to produce hourly potential 
+		evapotranspiration based on diurnal and annual sine curves
