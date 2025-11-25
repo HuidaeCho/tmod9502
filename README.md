@@ -1,4 +1,4 @@
-# TOPMODEL and GRIDATB Distribution Versions 95.02
+# TOPMODEL and GRIDATB Distribution Version 95.02
 
 These programs were originally written by Keith Beven and are distributed
 freely with only two conditions:
